@@ -44,4 +44,4 @@ Agrotrade is a prototype. You can open every screen and see how it would work, b
 
 You can [see how it's organised](docs/details.md), or [open an issue](https://github.com/dejesusbg/agrotrade/issues).
 
-The look became [md3](https://github.com/dejesusbg/md3)
+The look became [md3](https://github.com/dejesusbg/md3) · [MIT license](LICENSE)
